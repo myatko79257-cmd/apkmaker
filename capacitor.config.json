@@ -1,0 +1,9 @@
+{
+  "appId": "com.home.app",
+  "appName": "Home",
+  "webDir": "www",
+  "server": {
+    "url": "https://curious-moxie-fdbd4e.netlify.app/",
+    "cleartext": true
+  }
+}
